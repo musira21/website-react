@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #111111;
+  --color-background: #ffffff;
+  --color-surface: #e5e5ea;
+  --color-cta: #0071e3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #111111;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+section[id] {
+  scroll-margin-top: 1rem;
+}
+
+/* PRD design tokens — explicit fallbacks */
+.text-primary {
+  color: #111111;
+}
+
+.bg-surface {
+  background-color: #e5e5ea;
+}
+
+.bg-page {
+  background-color: #ffffff;
+}
+
+.text-cta {
+  color: #0071e3;
+}
+
+.bg-cta {
+  background-color: #0071e3;
+}
